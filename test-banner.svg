@@ -1,93 +1,82 @@
-<!-- Self-Hosted Animated Hero Banner -->
-<p align="center">
-  <a href="https://learnx10test.vercel.app/" target="_blank">
-    <img src="./test-banner.svg" alt="LearnX10 Test CBT Banner" width="100%" />
-  </a>
-</p>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A1F"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
 
-<!-- Primary Action Buttons -->
-<p align="center">
-  <a href="https://learnx10test.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/⚡_START_FREE_CBT_TEST-6366F1?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://learnx10library.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/📚_EXPLORE_LEARNX10_LIBRARY-06B6D4?style=for-the-badge&logo=bookstack&logoColor=white" />
-  </a>
-  <a href="https://github.com/rakshit-pal" target="_blank">
-    <img src="https://img.shields.io/badge/👨‍💻_DEVELOPER_PROFILE-0F172A?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#C7D2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
 
-<!-- Quick Status Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Exams-JEE_Main_%7C_JEE_Adv_%7C_Class_10--12-4F46E5?style=flat-square" />
-  <img src="https://img.shields.io/badge/Interface-Real_CBT_Mode-0EA5E9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Support-AI_Tutor_Enabled-10B981?style=flat-square" />
-  <img src="https://img.shields.io/badge/Access-100%25_Free-F59E0B?style=flat-square" />
-</p>
+    <linearGradient id="neonBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1">
+        <animate attributeName="stop-color" values="#6366F1;#06B6D4;#A855F7;#6366F1" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#A855F7;#6366F1;#06B6D4" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#6366F1;#06B6D4;#A855F7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
 
----
+    <radialGradient id="glowLeft" cx="18%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
 
-## 🖥️ Live CBT Platform Preview *(Click to Launch)*
+    <radialGradient id="glowRight" cx="84%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
 
-<p align="center">
-  <a href="https://learnx10test.vercel.app/" target="_blank">
-    <img src="./testwebpreview.png" alt="LearnX10 Test CBT Platform Preview" width="95%" />
-  </a>
-</p>
+    <pattern id="devGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#818CF8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
 
-<p align="center">
-  <sub>👆 Click the preview above to launch <b><a href="https://learnx10test.vercel.app/">learnx10test.vercel.app</a></b> live in your browser.</sub>
-</p>
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#devGrid)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#glowLeft)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#glowRight)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#818CF8" stroke-opacity="0.25" stroke-width="1.5"/>
 
----
+  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#neonBar)"/>
 
-## ✨ Overview & Mission
+  <rect x="415" y="34" width="370" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="445" cy="50" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="612" y="55" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">
+    LIVE CBT ENGINE &#8226; BUILT AT AGE 14
+  </text>
 
-> **"Real exam-hall preparation should be free for every student."**
+  <text x="600" y="142" text-anchor="middle" fill="url(#titleGrad)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1">
+    LearnX10 Test
+  </text>
 
-**LearnX10 Test** is the dedicated assessment and exam-simulation wing of the **LearnX10 Ecosystem**, started at **age 14** through modern AI-assisted development (*vibe coding*). Built to eliminate expensive test-series paywalls, it lets students practice **Previous Year Questions (PYQs)** and chapter quizzes in an authentic **Computer-Based Test (CBT)** interface — completely free.
+  <text x="600" y="185" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
+    Free NTA-Style CBT Exam Simulator for JEE Main, JEE Advanced &amp; Class 10&#8211;12
+  </text>
 
----
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+    <rect x="145" y="226" width="220" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.38"/>
+    <text x="255" y="250" fill="#E0E7FF">JEE Main &amp; Advanced</text>
 
-## 🚀 Core Platform Features
+    <rect x="385" y="226" width="205" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="487.5" y="250" fill="#E0F2FE">Class 10&#8211;12 PYQs</text>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ Authentic NTA-Style CBT Interface</h3>
-      <p>Exam-hall test environment featuring a live countdown timer, interactive question palette, mark-for-review controls, and distraction-free question navigation.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Multi-Exam PYQ Coverage</h3>
-      <p>Full-length previous year papers and objective practice quizzes spanning <b>JEE Main</b>, <b>JEE Advanced</b>, and <b>Class 10, 11 &amp; 12 Boards</b>.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 Integrated AI Tutor Support</h3>
-      <p>On-demand AI assistance built right into the test workflow so students can clarify doubts, review tough numericals, and strengthen weak concepts immediately.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Dynamic API-Driven Engine</h3>
-      <p>Structured REST API question pipelines deliver fast, zero-lag test loading alongside instant scoring and post-test accuracy feedback.</p>
-    </td>
-  </tr>
-</table>
+    <rect x="610" y="226" width="205" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="712.5" y="250" fill="#D1FAE5">Real CBT Interface</text>
 
----
+    <rect x="835" y="226" width="220" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#C084FC" stroke-opacity="0.38"/>
+    <text x="945" y="250" fill="#F3E8FF">AI Tutor Support</text>
+  </g>
 
-## 🏗️ System Architecture
-
-```mermaid
-flowchart LR
-    A["🌐 Student Device<br/>Mobile & Desktop"] --> B["⚡ CBT Exam Frontend<br/>Timer, Palette & Review Flags"]
-    B --> C["📡 Question Bank API<br/>JEE & Board PYQ JSON Streams"]
-    B --> D["🤖 AI Tutor Layer<br/>Concept & Doubt Resolution"]
-    B --> E["📊 Instant Evaluator<br/>Score Breakdown & Review"]
-
-    style A fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
-    style B fill:#1E1B4B,stroke:#6366F1,stroke-width:2px,color:#EEF2FF
-    style C fill:#0C4A6E,stroke:#06B6D4,stroke-width:2px,color:#E0F2FE
-    style D fill:#064E3B,stroke:#10B981,stroke-width:2px,color:#ECFDF5
-    style E fill:#3B0764,stroke:#A855F7,stroke-width:2px,color:#FAF5FF
+  <rect x="0" y="315" width="1200" height="5" rx="2" fill="url(#neonBar)"/>
+</svg>
